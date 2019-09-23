@@ -6,7 +6,10 @@ This tutorial assumes you have some experience with Unity or Game development, i
 
 After having installed Unity,
 
+## Importing Unity Package
+We will start by creating a project from scratch.
+
+
+## Event system
+
 ## Simple 2D UI
-
-## Dummy data
-
