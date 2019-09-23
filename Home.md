@@ -10,7 +10,7 @@ The easiest way to get started is to follow the instalation guide
 
 ### I want to play now!
 
-You are not patient!
+You are not patient!  
 Oke you are the best
 
 `This is just a code block    
