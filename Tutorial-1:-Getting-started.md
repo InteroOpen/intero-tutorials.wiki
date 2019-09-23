@@ -9,7 +9,7 @@ After having installed Unity,
 ## Importing Unity Package
 We will start by creating a project from scratch.
 
-
+[New project](https://user-images.githubusercontent.com/288289/65459050-94e10d80-de14-11e9-81f9-23ed2b82a9c3.png)
 ## Event system
 
 ## Simple 2D UI
