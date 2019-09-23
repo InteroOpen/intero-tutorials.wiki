@@ -6,7 +6,7 @@ This tutorial assumes you have some experience with Unity or Game development. I
 
 After having installed Unity,
 
-## Importing Unity Package
+## Import Unity Package
 We will start by creating a project from scratch. Open Unity, select 2d, select a name, and create a new 2d project by clicking on "create." 
 
 ![New project](https://user-images.githubusercontent.com/288289/65459500-ac6cc600-de15-11e9-9dee-aacf9928b0bd.png)
