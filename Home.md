@@ -13,5 +13,5 @@ The easiest way to get started is to follow the instalation guide
 You are not patient!
 Oke you are the best
 
-`1.This is just a code block    
-1.I wnat to see hot it looks`
+`This is just a code block    
+I want to see hot it looks`
