@@ -44,9 +44,7 @@ If you have trouble finding the project windows, I suggest going to the [Unity D
 
 ![new_folder](https://user-images.githubusercontent.com/288289/65549787-d5f42300-dee3-11e9-85a0-4b4b3a70f79b.png)
 
-After the folder is created, we double click the folder, and create the new script, by right clicking and selecting Create, C# Script. We name the script 
-
-* Tutorial1EventGenerator.cs
+After the folder is created, we double click the folder, and create the new script, by right clicking and selecting Create, C# Script. We name the script **Tutorial1EventGenerator.cs**
 
 ![new_script](https://user-images.githubusercontent.com/288289/65549793-d987aa00-dee3-11e9-9082-e625c49585d8.png)
 
@@ -58,6 +56,53 @@ The following window should appear with the generated code,
 
 ![vs_open](https://user-images.githubusercontent.com/288289/65549802-de4c5e00-dee3-11e9-904d-237d121d9528.png)
 event queue
+
+The event generator that we will write will create
+We will add the following libraries
+`
+using Intero.Common;
+using Intero.Events;
+`
+We also create a new ErgData object inside our class.
+
+`
+ErgData ergData;
+`
+and initialize the ergData object in the Start function:
+`
+ergData = new ErgData();
+`
+We also need to generate an ErgDataEvent object, and send the event to Intero's Event Manager Queue.
+`
+        ErgDataEvent e = new ErgDataEvent(ergData);
+        InteroEventManager.GetEventManager().SendEvent(e);
+`
+The final code should look something like this,
+`
+using Intero.Common;
+using Intero.Events;
+using UnityEngine;
+
+public class Tutorial1EventGenerator : MonoBehaviour
+{
+    // Start is called before the first frame update
+    ErgData ergData;
+    void Start()
+    {
+        ergData = new ErgData();
+        ErgDataEvent e = new ErgDataEvent(ergData);
+        InteroEventManager.GetEventManager().SendEvent(e);
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+
+    }
+}
+
+`
+
 
 ## Intero Event Manager
 
