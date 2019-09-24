@@ -60,9 +60,10 @@ event queue
 The event generator that we will write will create
 We will add the following libraries
 `
-using Intero.Common;
+using Intero.Common;  
 using Intero.Events;
 `
+
 We also create a new ErgData object inside our class.
 
 `
@@ -78,6 +79,9 @@ We also need to generate an ErgDataEvent object, and send the event to Intero's 
         InteroEventManager.GetEventManager().SendEvent(e);
 `
 The final code should look something like this,
+
+
+
 `
 using Intero.Common;
 using Intero.Events;
