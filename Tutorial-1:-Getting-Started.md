@@ -59,10 +59,10 @@ event queue
 
 The event generator that we will write will create
 We will add the following libraries
-`
+```
 using Intero.Common;  
 using Intero.Events;
-`
+```
 
 We also create a new ErgData object inside our class.
 
