@@ -33,9 +33,30 @@ We will now play with the Intero´s event manager, how the [event manager](todo_
 
 ### Generating Events
 
-For example, 
+To understand how events work, we will now create two new scripts one that generates events, and another one that listens to them.
 
+* Scripts/Tutorial1EventGenerator.cs
+* Scripts/Tutorial1EventListener.cs
 
+We do this by right clicking on the project window and selecting Create, Folder.
+
+If you have trouble finding the project windows, I suggest going to the [Unity Documentation](https://docs.unity3d.com/Manual/LearningtheInterface.html) for a good understanding about the unity editor UI layout.
+
+![new_folder](https://user-images.githubusercontent.com/288289/65549787-d5f42300-dee3-11e9-85a0-4b4b3a70f79b.png)
+
+After the folder is created, we double click the folder, and create the new script, by right clicking and selecting Create, C# Script. We name the script 
+
+* Tutorial1EventGenerator.cs
+
+![new_script](https://user-images.githubusercontent.com/288289/65549793-d987aa00-dee3-11e9-9082-e625c49585d8.png)
+
+Then we double click the script to start coding!
+
+![open_script](https://user-images.githubusercontent.com/288289/65549797-db516d80-dee3-11e9-9478-d905a22a313b.png)
+
+The following window should appear with the generated code,
+
+![vs_open](https://user-images.githubusercontent.com/288289/65549802-de4c5e00-dee3-11e9-904d-237d121d9528.png)
 event queue
 
 ## Intero Event Manager
