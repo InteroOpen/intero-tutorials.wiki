@@ -29,8 +29,17 @@ After everything is imported, you should have a new folder next to Scenes, calle
 
 ## Playing with events
 
+We will now play with the Intero´s event manager, how the [event manager](todo_event_manager) works is that when an event is generated and sent to the [event queue](todo_queue). All the objects listening to that event are notified, with the specific event object payload.
+
+### Generating Events
+
+For example, 
 
 
-## Event system
+event queue
+
+## Intero Event Manager
+
+
 
 ## Simple 2D UI
