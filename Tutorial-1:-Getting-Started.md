@@ -29,7 +29,8 @@ After everything is imported, you should have a new folder next to Scenes, calle
 
 ## Playing with events
 
-We will now play with the Intero´s event manager, how the [event manager](todo_event_manager) works is that when an event is generated and sent to the [event queue](todo_queue). All the objects listening to that event are notified, with the specific event object payload.
+We will now play with the Intero´s Event Manager. The [event manager](todo_event_manager) works by updating all objects listening to particular event type, when an event is generated and sent to the event Manager.
+The event listeners objects are stored in specific [event queue type](todo_queue) events. All the objects listening to that event are notified, with the specific event object payload.
 
 ### Generating Events
 
@@ -59,30 +60,30 @@ event queue
 
 The event generator that we will write will create
 We will add the following libraries
-```
+```c#
 using Intero.Common;  
 using Intero.Events;
 ```
 
 We also create a new ErgData object inside our class.
 
-`
+```c#
 ErgData ergData;
-`
+```
 and initialize the ergData object in the Start function:
-`
-ergData = new ErgData();
-`
+```c#
+        ergData = new ErgData();
+```
 We also need to generate an ErgDataEvent object, and send the event to Intero's Event Manager Queue.
-`
+```c#
         ErgDataEvent e = new ErgDataEvent(ergData);
         InteroEventManager.GetEventManager().SendEvent(e);
-`
+```
 The final code should look something like this,
 
 
 
-`
+```c#
 using Intero.Common;
 using Intero.Events;
 using UnityEngine;
@@ -105,7 +106,7 @@ public class Tutorial1EventGenerator : MonoBehaviour
     }
 }
 
-`
+```
 
 
 ## Intero Event Manager
