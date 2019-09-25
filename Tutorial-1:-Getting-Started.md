@@ -36,12 +36,7 @@ To understand how events work, we will now create two new scripts: One that gene
 * Scripts/Tutorial1EventGenerator.cs
 * Scripts/Tutorial1EventListener.cs
 
- In this section we will create a class that generates [ErgDataEvent`s](TODO_ErgDataEvent) events 
-
-
 ### Generating Events
-
-
 
 We do this by right clicking on the project window and selecting Create, Folder.  
 Name the folder **Scripts**
@@ -59,34 +54,33 @@ Then, we double click the script to start coding!
 
 ![open_script](https://user-images.githubusercontent.com/288289/65549797-db516d80-dee3-11e9-9478-d905a22a313b.png)
 
-The following window should appear with the generated code,
+The following window should appear with the generated code:
 
 ![vs_open](https://user-images.githubusercontent.com/288289/65549802-de4c5e00-dee3-11e9-904d-237d121d9528.png)
 
-The event generator that we will write will create
-We will add the following libraries
+In this class we will generate an [ErgDataEvent](ergdataevent) on the Start method.
+We will do this by adding the following libraries:
 ```c#
 using Intero.Common;  
 using Intero.Events;
 ```
 
-We also create a new ErgData object inside our class.
+We also create a new ErgData object inside our class:
 
 ```c#
 ErgData ergData;
 ```
-and initialize the ergData object in the Start function:
+
+and initialize the ergData object in the Start method:
 ```c#
         ergData = new ErgData();
 ```
-We also need to generate an ErgDataEvent object, and send the event to Intero's Event Manager Queue.
+Then, we create an ErgDataEvent object, and send the event to the Intero's [Event Manager Queue](eventmanagerqueue):
 ```c#
         ErgDataEvent e = new ErgDataEvent(ergData);
         InteroEventManager.GetEventManager().SendEvent(e);
 ```
-The final code should look something like this,
-
-
+The final code should look something like this:
 
 ```c#
 using Intero.Common;
