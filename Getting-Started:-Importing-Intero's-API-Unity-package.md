@@ -56,7 +56,7 @@ Then, we double click the **Tutorial1EventGenerator.cs** script to start coding!
 
 ![open_script](https://user-images.githubusercontent.com/288289/65549797-db516d80-dee3-11e9-9478-d905a22a313b.png)
 
-**Congrats!! you have installed Intero's API Unity plugin!!**. Now go to [Tutorial 1, Playing with events](https://github.com/savashito/intero-tutorials/wiki/Playing-With-Events) to have some more fun!
+**Congrats!! you have imported Intero's API Unity package!!**. Now go to [Tutorial 1, Playing with events](https://github.com/savashito/intero-tutorials/wiki/Playing-With-Events) to have some more fun!
 
 
 
