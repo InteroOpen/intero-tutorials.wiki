@@ -16,23 +16,21 @@ If you have trouble finding the project windows, I suggest going to the [Unity D
 
 After the folder is created, we double click the folder and create the new script by right-clicking and selecting Create, C# Script.  
 
-We name the first script **Tutorial1EventGenerator.cs**
+We name the first script **Tutorial1EventGenerator**
 
 ![new_script](https://user-images.githubusercontent.com/288289/65549793-d987aa00-dee3-11e9-9082-e625c49585d8.png)
 
 We create the second script by right-clicking and selecting Create, C# Script.  
-Name the second script **Tutorial1EventListener.cs**
+Name the second script **Tutorial1EventListener**
 
-Then, we double click the **Tutorial1EventGenerator.cs** script to start coding!
+Then, we double click the **Tutorial1EventGenerator** script to start coding!
 
 ![open_script](https://user-images.githubusercontent.com/288289/65549797-db516d80-dee3-11e9-9478-d905a22a313b.png)
 
 ### Generating Events
 
 After opening **Tutorial1EventGenerator.cs**, the following window should appear with the generated code:
-
-![vs_open](https://user-images.githubusercontent.com/288289/65549802-de4c5e00-dee3-11e9-904d-237d121d9528.png)
-
+![vs_open](https://user-images.githubusercontent.com/288289/65633296-5f1d5f80-dfa1-11e9-976f-69a2c67c7200.png)
 Make sure that the class name is the same as the file name, meaning that you should see:
 
 ```c#
