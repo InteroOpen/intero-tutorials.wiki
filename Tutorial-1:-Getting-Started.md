@@ -29,17 +29,21 @@ After everything is imported, you should have a new folder next to Scenes, calle
 
 ## Playing with events
 
-We will now play with the Intero´s Event Manager. The [event manager](todo_event_manager) works by updating all objects listening to particular event type, when an event is generated and sent to the event Manager.
-The event listeners objects are stored in specific [event queue type](todo_queue) events. All the objects listening to that event are notified, with the specific event object payload.
+We will now play with [Intero´s Event Manager](eventmanager) to become familiar with how the API modules communicate between each other.
 
-### Generating Events
-
-To understand how events work, we will now create two new scripts one that generates events, and another one that listens to them.
+To understand how events work, we will now create two new scripts: One that generates events and another one that listens to them.
 
 * Scripts/Tutorial1EventGenerator.cs
 * Scripts/Tutorial1EventListener.cs
 
-We do this by right clicking on the project window and selecting Create, Folder.
+ In this section we will create a class that generates [ErgDataEvent`s](TODO_ErgDataEvent) events 
+
+
+### Generating Events
+
+
+
+We do this by right clicking on the project window and selecting Create, Folder. Name the folder **Scripts**
 
 If you have trouble finding the project windows, I suggest going to the [Unity Documentation](https://docs.unity3d.com/Manual/LearningtheInterface.html) for a good understanding about the unity editor UI layout.
 
@@ -111,6 +115,8 @@ public class Tutorial1EventGenerator : MonoBehaviour
 
 ## Intero Event Manager
 
-
+17253742 V000439887
+The [event manager](todo_event_manager) works by updating all objects listening to particular event type, when an event is generated and sent to the event Manager.
+The event listeners objects are stored in specific [event queue type](todo_queue) events. All the objects listening to that event are notified, with the specific event object payload.
 
 ## Simple 2D UI
