@@ -25,33 +25,4 @@ After everything is imported, you should have a new folder next to Scenes, calle
 
 ![API imported](https://user-images.githubusercontent.com/288289/65477155-0936a380-de4b-11e9-99ac-abcd1f88d200.png)
 
-## Playing with events
-
-We will now play with [Intero´s Event Manager](eventmanager) to become familiar with how the API modules communicate between each other.
-
-To understand how events work, we will now create two new scripts: one that generates events and another one that listens to them.
-
-* Scripts/Tutorial1EventGenerator.cs
-* Scripts/Tutorial1EventListener.cs
-
-We do this by right-clicking on the project window and selecting Create, Folder.  
-Name the folder **Scripts**.
-
-If you have trouble finding the project windows, I suggest going to the [Unity Documentation](https://docs.unity3d.com/Manual/LearningtheInterface.html) for a good understanding about the unity editor UI layout.
-
-![new_folder](https://user-images.githubusercontent.com/288289/65549787-d5f42300-dee3-11e9-85a0-4b4b3a70f79b.png)
-
-After the folder is created, we double click the folder, and create the new script, by right clicking and selecting Create, C# Script.  
-
-We name the first script **Tutorial1EventGenerator.cs**
-
-![new_script](https://user-images.githubusercontent.com/288289/65549793-d987aa00-dee3-11e9-9082-e625c49585d8.png)
-
-We create the second script, by right clicking and selecting Create, C# Script.  
-Name the second script **Tutorial1EventListener.cs**
-
-Then, we double click the **Tutorial1EventGenerator.cs** script to start coding!
-
-![open_script](https://user-images.githubusercontent.com/288289/65549797-db516d80-dee3-11e9-9478-d905a22a313b.png)
-
 **Congrats!! you have imported Intero's API Unity package!!**. Now go to [Playing with events](https://github.com/savashito/intero-tutorials/wiki/Playing-With-Events) to have some more fun!
