@@ -141,7 +141,7 @@ Inside the **IListenerErg.OnErgDataEvent**, we will remove:
 ```c#
 throw new System.NotImplementedException();
 ``` 
-add a **Debug.Log** to printout the payload to the terminal:
+Add a **Debug.Log** to printout the payload to the terminal:
 
 ```c#
 UnityEngine.Debug.Log("got ergData " + ergDataEvent.ergData);
@@ -200,9 +200,8 @@ In the inspector window, add a new component and select **Tutorial1EventGenerato
 Unity Editor window should look like this:
 ![4 final](https://user-images.githubusercontent.com/288289/65605205-53fd0c00-df6e-11e9-80e9-b4e3a1850975.png)
 Click play and go to the console window.
-The Message
+The following message should be outputted:
 > got ergData [pace: 0,t: 0,d: 0,spm: 0, avgPower: 0, i: 0]
 
-Should be outputted.
 ![5 Final run](https://user-images.githubusercontent.com/288289/65605206-5495a280-df6e-11e9-93d9-315645198112.png)
 **Congratulations! You have completed your first tutorial!**
