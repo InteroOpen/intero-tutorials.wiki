@@ -87,7 +87,7 @@ void Update()
 ```
 
 Additionally we can save some more processing resources by only updating the calculation of distance, speed, and the creation of the ErgDataEvent object when 10 **Update**'s happen:
-
+```c#
 void Update()
 {
     updateCount++;
@@ -100,7 +100,7 @@ void Update()
         InteroEventManager.GetEventManager().SendEvent(e);
     }
 }
-
+```
 Now we will work to produce more realistic data, UnityEngine provides a function that might be useful for this:
 ```c#
 float time = Time.timeSinceLevelLoad;
