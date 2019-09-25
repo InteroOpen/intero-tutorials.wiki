@@ -61,6 +61,13 @@ Then, we double click the **Tutorial1EventGenerator.cs** script to start coding!
 After opening **Tutorial1EventGenerator.cs**, the following window should appear with the generated code:
 
 ![vs_open](https://user-images.githubusercontent.com/288289/65549802-de4c5e00-dee3-11e9-904d-237d121d9528.png)
+
+Make sure that the class name is the same as the file name, meaning that you should see:
+
+```c#
+public class Tutorial1EventGenerator : MonoBehaviour
+```
+
 We will remove System.Collections and System.Collections.Generic, which are libraries we will not use for this tutorial.
 
 ```c#
@@ -129,6 +136,12 @@ Also, remember to remove:
 using System.Collections;
 using System.Collections.Generic;
 ```
+and double check that the class name is the same as the file name, meaning that you should see:
+
+```c#
+public class Tutorial1EventListener : MonoBehaviour
+```
+
 Now it is time to implemente the [IListenerErg](IListenerErg) interface, add:
 ```c#
 public class Tutorial1EventListener : MonoBehaviour, IListenerErg
@@ -166,8 +179,37 @@ Inside the Awake function, we will add our **Tutorial1EventListener** to the **I
 InteroEventManager.GetEventManager().AddListener(this);
 ```
 
+The 
 
+```c#
+using Intero.Events;
+using UnityEngine;
 
+public class Tutorial1EventListener : MonoBehaviour, IListenerErg
+{
+    void IListenerErg.OnErgDataEvent(ErgDataEvent ergDataEvent)
+    {
+        UnityEngine.Debug.Log("got ergData " + ergDataEvent.ergData);
+    }
+
+    void IListenerErg.OnStrokeDataEvent(StrokeDataEvent strokeDataEvent)
+    {
+        throw new System.NotImplementedException();
+    }
+
+    // Start is called before the first frame update
+    void Awake()
+    {
+        InteroEventManager.GetEventManager().AddListener(this);
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
+```
 
 
 
