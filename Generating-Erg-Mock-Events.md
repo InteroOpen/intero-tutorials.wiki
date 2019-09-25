@@ -37,9 +37,10 @@ public class Tutorial1EventGenerator : MonoBehaviour
 We go back to unity editor, and hit the run button.
 We will see that we now get many event calls from our event listener displaying:
 > got ergData [pace: 0,t: 0,d: 0,spm: 0, avgPower: 0, i: 0]
-Image 1 Collapesed
+
+![1collapsed](https://user-images.githubusercontent.com/288289/65623385-4c992b00-df8d-11e9-8bcc-4d482a3c2fa9.png)
 When we hit the collapse button, we should see each individual call
-Image 2 UnCollapesed
+![2uncollapsed](https://user-images.githubusercontent.com/288289/65623386-4c992b00-df8d-11e9-9893-d8d1d81f5d6d.png)
 We will now add a variable to add distance and time, to make data more real, we do this by adding the following lines under the **Update** function.
 ```c#
 ergData.distance = 1 + ergData.distance;
@@ -47,7 +48,7 @@ ergData.time = 1.0f/60.0f + ergData.time;
 ``` 
 
 This generates the following output:
-Image 3, updating time distance
+![3UpdtatingTimeDistance](https://user-images.githubusercontent.com/288289/65623387-4c992b00-df8d-11e9-82bd-eb51ec24aab8.png)
 Every time update is called, we increase the distance by one, and the time by 1/60. The reason we increase the time by 1/60, is because the default configuration of Unity is that Update is called 60 times per second: [Unity Update Documentation](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Update.html). This behavior is not guarantee and can result in poor mock data behavior. Furthermore, it generates to many events, which is unrealistic, and could lead to poor performance 
 
 ## Improving Erg Mock Events
@@ -86,7 +87,7 @@ void Update()
 }
 ```
 
-Additionally we can save some more processing resources by only updating the calculation of distance, speed, and the creation of the ErgDataEvent object when 10 **Update**'s happen:
+Additionally, we can save some more processing resources by only updating the calculation of distance, speed, and the creation of the ErgDataEvent object when 10 **Update**'s happen:
 ```c#
 void Update()
 {
@@ -145,10 +146,10 @@ namespace Intero.BLE
 }
 ```
 The output of this code 
-Image4 zero pace
+![4ZeroPace](https://user-images.githubusercontent.com/288289/65623388-4c992b00-df8d-11e9-98ba-0ddb40664a25.png)
 By default the pace is zero, so this generates an error in the calculation of the distance. This can be fixed by setting the pace variable to any value, for example if we want a pace of 2:00/500m we should set pace to be 120.
 We do this directly from the unity editor, by selecting **Tutorial1GenerateEvents** on the herarchy tree and under inspector, setting the pace parameter from the **Tutorial1GenerateEvents** script to 120
-Image5 set pace
+![5SetPace](https://user-images.githubusercontent.com/288289/65623390-4d31c180-df8d-11e9-9c5a-7ea9900795f4.png)
 
 
 
