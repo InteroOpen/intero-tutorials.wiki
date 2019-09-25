@@ -55,11 +55,24 @@ We will start by limiting the number of events generated every second, this can 
 ```c#
 int updateCount = 0;
 ```
-Everytime update is called we add one value to the counter with: 
+Everytime the **Update** method is called we want to add one value to the counter with, we do this by adding the following line to the **Update** method:
 ```c#
 updateCount++;
 ```
-When the counter exceeds a value, 10 for example, we generate a new erg event.
+Only when the counter exceeds a value, 10 for example, we want to generate a new erg event.
+We do this by wrapping the call that generates the event with a conditional that checks if the **Update** method has been called 10 times since the last call. 
+
+```c#
+        if (updateCount > 10)
+        {
+            updateCount = 0;
+            ergData.distance = 1 + ergData.distance;
+            ergData.time = 1.0f/60.0f + ergData.time;
+            ErgDataEvent e = new ErgDataEvent(erg);
+            InteroEventManager.GetEventManager().SendEvent(e);
+        }
+```
+
 Your code should look something similar to:
 ```c#
 using UnityEngine;
