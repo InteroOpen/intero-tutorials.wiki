@@ -55,13 +55,3 @@ Then, we double click the **Tutorial1EventGenerator.cs** script to start coding!
 ![open_script](https://user-images.githubusercontent.com/288289/65549797-db516d80-dee3-11e9-9478-d905a22a313b.png)
 
 **Congrats!! you have imported Intero's API Unity package!!**. Now go to [Tutorial 1, Playing with events](https://github.com/savashito/intero-tutorials/wiki/Playing-With-Events) to have some more fun!
-
-
-
-## Intero Event Manager
-
-17253742 V000439887
-The [event manager](todo_event_manager) works by updating all objects listening to particular event type, when an event is generated and sent to the event Manager.
-The event listeners objects are stored in specific [event queue type](todo_queue) events. All the objects listening to that event are notified, with the specific event object payload.
-
-## Simple 2D UI
