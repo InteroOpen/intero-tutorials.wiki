@@ -165,7 +165,12 @@ This will add two new methods, **IListenerErg.OnErgDataEvent** and **IListenerEr
 
 ![4implentedExplicit](https://user-images.githubusercontent.com/288289/65564962-2b482880-df14-11e9-8b08-aca755dde77e.png)
 
-Inside the **IListenerErg.OnErgDataEvent**, we will add a **Debug.Log** to printout the payload to the terminal:
+Inside the **IListenerErg.OnErgDataEvent**, we will remove:
+
+```c#
+throw new System.NotImplementedException();
+``` 
+add a **Debug.Log** to printout the payload to the terminal:
 
 ```c#
 UnityEngine.Debug.Log("got ergData " + ergDataEvent.ergData);
