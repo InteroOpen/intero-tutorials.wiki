@@ -1,5 +1,3 @@
-## Playing with events
-
 This tutorial assumes you have created a new project, and already imported Intero's API Unity Package, which is explained in the [Getting Started Tutorial](https://github.com/savashito/intero-tutorials/wiki/Tutorial-1%3A-Getting-Started).
 
 We will now play with [Intero´s Event Manager](eventmanager) to become familiar with how the API modules communicate between each other.
