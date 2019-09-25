@@ -36,8 +36,6 @@ To understand how events work, we will now create two new scripts: One that gene
 * Scripts/Tutorial1EventGenerator.cs
 * Scripts/Tutorial1EventListener.cs
 
-### Generating Events
-
 We do this by right clicking on the project window and selecting Create, Folder.  
 Name the folder **Scripts**
 
@@ -50,13 +48,23 @@ We name the first script **Tutorial1EventGenerator.cs**
 
 ![new_script](https://user-images.githubusercontent.com/288289/65549793-d987aa00-dee3-11e9-9082-e625c49585d8.png)
 
-Then, we double click the script to start coding!
+We name the second script **Tutorial1EventListener.cs**
+
+Then, we double click the **Tutorial1EventGenerator.cs** script to start coding!
 
 ![open_script](https://user-images.githubusercontent.com/288289/65549797-db516d80-dee3-11e9-9478-d905a22a313b.png)
 
-The following window should appear with the generated code:
+### Generating Events
+
+After opening **Tutorial1EventGenerator.cs**, the following window should appear with the generated code:
 
 ![vs_open](https://user-images.githubusercontent.com/288289/65549802-de4c5e00-dee3-11e9-904d-237d121d9528.png)
+We will remove, System.Collections and System.Collections.Generic, which are libraries we will not use for this tutorial.
+
+```c#
+using System.Collections;
+using System.Collections.Generic;
+```
 
 In this class we will generate an [ErgDataEvent](ergdataevent) on the Start method.
 We will do this by adding the following libraries:
@@ -104,7 +112,14 @@ public class Tutorial1EventGenerator : MonoBehaviour
 
     }
 }
+```
 
+### Generating Events
+
+Now we will open **Tutorial1EventListener.cs**. We add the Intero.Event library:
+
+```c#
+using Intero.Events;
 ```
 
 
