@@ -56,7 +56,7 @@ We will start by limiting the number of events generated every second, this can 
 ```c#
 int updateCount = 0;
 ```
-Everytime the **Update** method is called we want to add one value to the counter with, we do this by adding the following line to the **Update** method:
+Every time the **Update** method is called, we want to add one value to the counter, **updateCount**. We do this by adding the following line to the **Update** method:
 ```c#
 updateCount++;
 ```
