@@ -125,7 +125,7 @@ If we hover over IListenerErg, we will get the following error:
 ```
 ![1Hover_IListenerErg](https://user-images.githubusercontent.com/288289/65564892-f5a33f80-df13-11e9-8b92-4119ee5cf92e.png)
 
-This can be automatically fixed by left-clicking on IListenerErg and selecting Quick Fix from the menu.
+This can be fixed by left-clicking on IListenerErg and selecting Quick Fix from the menu.
 ![2Leftclick_IListener](https://user-images.githubusercontent.com/288289/65564686-46666880-df13-11e9-80f3-603ac4a3e145.png)
 
 We will then click on the new menu that appears and select Implement interface explicitly,
