@@ -196,7 +196,7 @@ Create a new Empty Object again from the hierarchy window and rename it to **Tut
 In the inspector window, add a new component and select **Tutorial1EventGenerator.cs**.
 
 Unity Editor window should look like this:
-![4 final](https://user-images.githubusercontent.com/288289/65605205-53fd0c00-df6e-11e9-80e9-b4e3a1850975.png)
+![4 final](https://user-images.githubusercontent.com/288289/65633855-a3f5c600-dfa2-11e9-98b2-a9f4d11c9d78.png)
 Click play and go to the console window.
 The following message should be outputted:
 > got ergData [pace: 0,t: 0,d: 0,spm: 0, avgPower: 0, i: 0]
