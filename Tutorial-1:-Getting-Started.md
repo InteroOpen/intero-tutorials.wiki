@@ -123,6 +123,54 @@ Now we will open **Tutorial1EventListener.cs**. We add the Intero.Event library:
 ```c#
 using Intero.Events;
 ```
+Also, remember to remove:
+
+```c#
+using System.Collections;
+using System.Collections.Generic;
+```
+Now it is time to implemente the [IListenerErg](IListenerErg) interface, add:
+```c#
+public class Tutorial1EventListener : MonoBehaviour, IListenerErg
+```
+
+If we hover over IListenerErg, we will get the following error: 
+```
+'Tutorial1EventListener' does not implement interface member 'IListenerErg.OnErgDataEvent(ErgDataEvent)'
+'Tutorial1EventListener' does not implement interface member 'IListenerErg.OnStrokeDataEvent(ErgDataEvent)'
+```
+![1Hover_IListenerErg](https://user-images.githubusercontent.com/288289/65564892-f5a33f80-df13-11e9-8b92-4119ee5cf92e.png)
+
+This can be automatically fixed by left clicking on IListenerErg, and selecting Quick Fix from the menu.
+![2Leftclick_IListener](https://user-images.githubusercontent.com/288289/65564686-46666880-df13-11e9-80f3-603ac4a3e145.png)
+
+We will then click on the new menu that appears and select Implement interface explicity,
+
+![3click_implement explicit](https://user-images.githubusercontent.com/288289/65564938-166b9500-df14-11e9-8a7b-3d79b11400ea.png)
+
+This will add two new methods, **IListenerErg.OnErgDataEvent** and **IListenerErg.OnStrokeDataEvent** and generate the following code
+
+![4implentedExplicit](https://user-images.githubusercontent.com/288289/65564962-2b482880-df14-11e9-8b08-aca755dde77e.png)
+
+Inside the **IListenerErg.OnErgDataEvent**, we will add a **Debug.Log** to printout the payload to the terminal:
+
+```c#
+UnityEngine.Debug.Log("got ergData " + ergDataEvent.ergData);
+```
+
+We will rename the **Start** function from Unity to **Awake**. Awake is called before Start, if you are interested to learn more, visit [awake and start](https://learn.unity.com/tutorial/awake-and-start#) tutorial from Unity.
+
+Inside the Awake function, we will add our **Tutorial1EventListener** to the **Intero Event Manager** event queue with following line:
+
+```c#
+InteroEventManager.GetEventManager().AddListener(this);
+```
+
+
+
+
+
+
 
 
 ## Intero Event Manager
