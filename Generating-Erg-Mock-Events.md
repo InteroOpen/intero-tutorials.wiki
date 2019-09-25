@@ -60,44 +60,46 @@ Everytime the **Update** method is called we want to add one value to the counte
 updateCount++;
 ```
 Only when the counter exceeds a value, 10 for example, we want to generate a new erg event.
-We do this by wrapping the call that generates the event with a conditional that checks if the **Update** method has been called 10 times since the last call. 
+We do this by wrapping the call that generates the event (``` InteroEventManager.GetEventManager().SendEvent(e); ```) with a conditional that checks if the **Update** method has been called 10 times since the last call:
 
 ```c#
         if (updateCount > 10)
         {
             updateCount = 0;
-            ergData.distance = 1 + ergData.distance;
-            ergData.time = 1.0f/60.0f + ergData.time;
-            ErgDataEvent e = new ErgDataEvent(erg);
             InteroEventManager.GetEventManager().SendEvent(e);
         }
 ```
 
-Your code should look something similar to:
+Your Update method should look something similar to:
 ```c#
-using UnityEngine;
-using Intero.Common;
-using Intero.Events;
-
-public class Tutorial1EventGenerator : MonoBehaviour
+void Update()
 {
-    ErgData erg = new ErgData();
-    int updateCount = 0;
-
-    void Update()
+    updateCount++;
+    ergData.distance = 1 + ergData.distance;
+    ergData.time = 1.0f/60.0f + ergData.time;
+    ErgDataEvent e = new ErgDataEvent(erg);
+    if (updateCount > 10)
     {
-        updateCount++;
-        if (updateCount > 10)
-        {
-            updateCount = 0;
-            ergData.distance = 1 + ergData.distance;
-            ergData.time = 1.0f/60.0f + ergData.time;
-            ErgDataEvent e = new ErgDataEvent(erg);
-            InteroEventManager.GetEventManager().SendEvent(e);
-        }
+        updateCount = 0;
+        InteroEventManager.GetEventManager().SendEvent(e);
     }
 }
 ```
+
+Additionally we can save some more processing resources by only updating the calculation of distance, speed, and the creation of the ErgDataEvent object when 10 **Update**'s happen:
+
+void Update()
+{
+    updateCount++;
+    if (updateCount > 10)
+    {
+        ergData.distance = 1 + ergData.distance;
+        ergData.time = 1.0f/60.0f + ergData.time;
+        ErgDataEvent e = new ErgDataEvent(erg);
+        updateCount = 0;
+        InteroEventManager.GetEventManager().SendEvent(e);
+    }
+}
 
 Now we will work to produce more realistic data, UnityEngine provides a function that might be useful for this:
 ```c#
