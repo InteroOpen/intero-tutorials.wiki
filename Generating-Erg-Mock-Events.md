@@ -98,6 +98,8 @@ This function holds the time progressed since the scene was loaded. Additionally
 ```c#
 float distance = 500 * (time / pace); // Distance in meters
 ```
+Pace is a variable that indicates the time it takes in seconds to travel 500 m. Usually this type of metric is used by Concept2 PM5 Rowing Machines. For example, if someone is rowing at a pace of 2:00 per 500m, pace would be 120s (60s + 60s = 2 min).
+
 The resulting code is:
 ```c#
 using UnityEngine;
@@ -133,7 +135,9 @@ namespace Intero.BLE
 ```
 The output of this code 
 Image4 zero pace
-By default the pace is zero, so this generates an error in the calculation of the distance. This can be fixed by setting the pace variable to any value, for example if we want a pace of 2:00/500m we should set this  
+By default the pace is zero, so this generates an error in the calculation of the distance. This can be fixed by setting the pace variable to any value, for example if we want a pace of 2:00/500m we should set pace to be 120.
+We do this directly from the unity editor, by selecting **Tutorial1GenerateEvents** on the herarchy tree and under inspector, setting the pace parameter from the **Tutorial1GenerateEvents** script to 120
+Image5 set pace
 
 
 
