@@ -1,0 +1,139 @@
+We will now generate useful dummy erg events every second, this will help us test our app without having to connect to real physical hardware (rowing machine/PM5).
+
+This tutorial starts off from [Playing with events](https://github.com/savashito/intero-tutorials/wiki/Playing-With-Events).
+
+## Updating Tutorial1EventGenerator
+
+We start by opening **Tutorial1EventGenerator.cs**. Then from the Start function, we move
+```c#
+ErgDataEvent e = new ErgDataEvent(ergData);
+InteroEventManager.GetEventManager().SendEvent(e);
+```
+to the Update function.
+Resulting in the following code:
+
+```c#
+using Intero.Common;
+using Intero.Events;
+using UnityEngine;
+
+public class Tutorial1EventGenerator : MonoBehaviour
+{
+    // Start is called before the first frame update
+    ErgData ergData;
+    void Start()
+    {
+        ergData = new ErgData();
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+		ErgDataEvent e = new ErgDataEvent(ergData);
+		InteroEventManager.GetEventManager().SendEvent(e);
+    }
+}
+```
+We go back to unity editor, and hit the run button.
+We will see that we now get many event calls from our event listener displaying:
+> got ergData [pace: 0,t: 0,d: 0,spm: 0, avgPower: 0, i: 0]
+Image 1 Collapesed
+When we hit the collapse button, we should see each individual call
+Image 2 UnCollapesed
+We will now add a variable to add distance and time, to make data more real, we do this by adding the following lines under the **Update** function.
+```c#
+ergData.distance = 1 + ergData.distance;
+ergData.time = 1.0f/60.0f + ergData.time;
+``` 
+
+This generates the following output:
+Image 3, updating time distance
+Every time update is called, we increase the distance by one, and the time by 1/60. The reason we increase the time by 1/60, is because the default configuration of Unity is that Update is called 60 times per second: [Unity Update Documentation](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Update.html). This behavior is not guarantee and can result in poor mock data behavior. Furthermore, it generates to many events, which is unrealistic, and could lead to poor performance 
+
+## Improving Erg Mock Events
+We will start by limiting the number of events generated every second, this can be achieved by adding a variable to track how many times the update function has been called. We add a field variable, define inside the class and outside any class method:
+```c#
+int updateCount = 0;
+```
+Everytime update is called we add one value to the counter with: 
+```c#
+updateCount++;
+```
+When the counter exceeds a value, 10 for example, we generate a new erg event.
+Your code should look something similar to:
+```c#
+using UnityEngine;
+using Intero.Common;
+using Intero.Events;
+using System.Collections;
+
+namespace Intero.BLE
+{
+    public class Tutorial1EventGenerator : MonoBehaviour
+    {
+        ErgData erg = new ErgData();
+        int updateCount = 0;
+
+        void Update()
+        {
+            updateCount++;
+            if (updateCount > 10)
+            {
+                updateCount = 0;
+                ergData.distance = 1 + ergData.distance;
+                ergData.time = 1.0f/60.0f + ergData.time;
+                ErgDataEvent e = new ErgDataEvent(erg);
+                InteroEventManager.GetEventManager().SendEvent(e);
+            }
+        }
+    }
+}
+```
+
+Now we will work to produce more realistic data, UnityEngine provides a function that might be useful for this:
+```c#
+float time = Time.timeSinceLevelLoad;
+```
+This function holds the time progressed since the scene was loaded. Additionally we calculate the distance from the pace variable, rather than just adding something every frame.
+```c#
+float distance = 500 * (time / pace); // Distance in meters
+```
+The resulting code is:
+```c#
+using UnityEngine;
+using Intero.Common;
+using Intero.Events;
+using System.Collections;
+
+namespace Intero.BLE
+{
+    public class Tutorial1EventGenerator : MonoBehaviour
+    {
+        ErgData erg = new ErgData();
+        public float pace;
+        int updateCount = 0;
+
+        void Update()
+        {
+            float time = Time.timeSinceLevelLoad;
+            float distance = 500 * (time / pace); // Distance in meters
+            updateCount++;
+            if (updateCount > 10)
+            {
+                updateCount = 0;
+                erg.time = time;
+                erg.pace = pace;
+                erg.distance = distance;
+                ErgDataEvent e = new ErgDataEvent(erg);
+                InteroEventManager.GetEventManager().SendEvent(e);
+            }
+        }
+    }
+}
+```
+The output of this code 
+Image4 zero pace
+By default the pace is zero, so this generates an error in the calculation of the distance. This can be fixed by setting the pace variable to any value, for example if we want a pace of 2:00/500m we should set this  
+
+
+
