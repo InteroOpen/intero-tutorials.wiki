@@ -184,7 +184,7 @@ Inside the Awake function, we will add our **Tutorial1EventListener** to the **I
 InteroEventManager.GetEventManager().AddListener(this);
 ```
 
-The final code for ** Tutorial1EventListener ** should look something like:
+The final code for **Tutorial1EventListener** should look something like:
 
 ```c#
 using Intero.Events;
@@ -218,10 +218,8 @@ public class Tutorial1EventListener : MonoBehaviour, IListenerErg
 
 Now let's go back to the Unity Editor window, left click on the hierarchy window and create a new Empty Object.
 ![1 NewObject](https://user-images.githubusercontent.com/288289/65605161-43e52c80-df6e-11e9-8565-4623b4a999ad.png)
-
 Select the object, open the inspector window and rename it to **Tutorial1EventGenerator**.
 ![2 renameObject](https://user-images.githubusercontent.com/288289/65605207-5495a280-df6e-11e9-86d5-34b52ed49b85.png)
-
 In the inspector window, add a new component and select **Tutorial1EventGenerator.cs**
 ![3select GenerateEv](https://user-images.githubusercontent.com/288289/65605204-53fd0c00-df6e-11e9-9ecd-9e55b7fed069.png)
 
@@ -230,16 +228,13 @@ In the inspector window, add a new component and select **Tutorial1EventGenerato
 
 Unity Editor window should look like this:
 ![4 final](https://user-images.githubusercontent.com/288289/65605205-53fd0c00-df6e-11e9-80e9-b4e3a1850975.png)
-
 Click they play and go to the console window.
 The Message
 > got ergData [pace: 0,t: 0,d: 0,spm: 0, avgPower: 0, i: 0]
 
 Should be outputted
-
 ![5 Final run](https://user-images.githubusercontent.com/288289/65605206-5495a280-df6e-11e9-93d9-315645198112.png)
-
-Congrats!! you have completed your first tutorial!!
+**Congrats!! you have completed your first tutorial!!**
 
 
 
