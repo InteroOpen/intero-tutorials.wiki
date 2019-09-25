@@ -51,7 +51,7 @@ Image 3, updating time distance
 Every time update is called, we increase the distance by one, and the time by 1/60. The reason we increase the time by 1/60, is because the default configuration of Unity is that Update is called 60 times per second: [Unity Update Documentation](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Update.html). This behavior is not guarantee and can result in poor mock data behavior. Furthermore, it generates to many events, which is unrealistic, and could lead to poor performance 
 
 ## Improving Erg Mock Events
-We will start by limiting the number of events generated every second, this can be achieved by adding a variable to track how many times the update function has been called. We add a field variable, define inside the class and outside any class method:
+We will start by limiting the number of events generated every second, this can be achieved by adding a variable to track how many times the update function has been called. We now add a field variable beneath the ```public class Tutorial1EventGenerator : MonoBehaviour```:
 ```c#
 int updateCount = 0;
 ```
@@ -65,26 +65,22 @@ Your code should look something similar to:
 using UnityEngine;
 using Intero.Common;
 using Intero.Events;
-using System.Collections;
 
-namespace Intero.BLE
+public class Tutorial1EventGenerator : MonoBehaviour
 {
-    public class Tutorial1EventGenerator : MonoBehaviour
-    {
-        ErgData erg = new ErgData();
-        int updateCount = 0;
+    ErgData erg = new ErgData();
+    int updateCount = 0;
 
-        void Update()
+    void Update()
+    {
+        updateCount++;
+        if (updateCount > 10)
         {
-            updateCount++;
-            if (updateCount > 10)
-            {
-                updateCount = 0;
-                ergData.distance = 1 + ergData.distance;
-                ergData.time = 1.0f/60.0f + ergData.time;
-                ErgDataEvent e = new ErgDataEvent(erg);
-                InteroEventManager.GetEventManager().SendEvent(e);
-            }
+            updateCount = 0;
+            ergData.distance = 1 + ergData.distance;
+            ergData.time = 1.0f/60.0f + ergData.time;
+            ErgDataEvent e = new ErgDataEvent(erg);
+            InteroEventManager.GetEventManager().SendEvent(e);
         }
     }
 }
