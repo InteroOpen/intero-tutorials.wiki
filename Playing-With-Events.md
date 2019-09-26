@@ -27,7 +27,7 @@ Then, we double click the **Tutorial1EventGenerator** script to start coding!
 
 ![open_script](https://user-images.githubusercontent.com/288289/65549797-db516d80-dee3-11e9-9478-d905a22a313b.png)
 
-### Generating Events
+## Generating Events
 
 After opening **Tutorial1EventGenerator.cs**, the following window should appear with the generated code:
 ![vs_open](https://user-images.githubusercontent.com/288289/65633296-5f1d5f80-dfa1-11e9-976f-69a2c67c7200.png)
@@ -92,7 +92,7 @@ public class Tutorial1EventGenerator : MonoBehaviour
 }
 ```
 
-### Generating Events
+## Listening to Events
 
 Now we will open **Tutorial1EventListener.cs**. We will add the Intero.Event library:
 
