@@ -40,7 +40,7 @@ We will see that we now get many event calls from our event listener, displaying
 ![1collapsed](https://user-images.githubusercontent.com/288289/65623385-4c992b00-df8d-11e9-8bcc-4d482a3c2fa9.png)
 When we hit the collapse button, we should see each individual call:
 ![2uncollapsed](https://user-images.githubusercontent.com/288289/65623386-4c992b00-df8d-11e9-9893-d8d1d81f5d6d.png)
-We will now add a variable to add distance and time, to make the data more realistic. We do this by adding the following lines under the **Update** function.
+We will now add a variable to add distance and time. We do this by adding the following lines under the **Update** function.
 ```c#
 ergData.distance = 1 + ergData.distance;
 ergData.time = 1.0f/60.0f + ergData.time;
@@ -108,7 +108,7 @@ void Update()
     }
 }
 ```
-Now we will work to produce more realistic data, UnityEngine provides a function that might be useful for this:
+Now we will work to produce more realistic data. **UnityEngine** provides a useful function:
 ```c#
 float time = Time.timeSinceLevelLoad;
 ```
