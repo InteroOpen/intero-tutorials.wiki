@@ -126,7 +126,7 @@ If we hover over IListenerErg, we will get the following error:
 This can be fixed by left-clicking on IListenerErg and selecting Quick Fix from the menu.
 ![2Leftclick_IListener](https://user-images.githubusercontent.com/288289/65564686-46666880-df13-11e9-80f3-603ac4a3e145.png)
 
-We will then click on the new menu that appears and select Implement interface explicitly,
+We will then click on the new menu that appears and select "Implement interface explicitly."
 
 ![3click_implement explicit](https://user-images.githubusercontent.com/288289/65564938-166b9500-df14-11e9-8a7b-3d79b11400ea.png)
 
@@ -145,7 +145,7 @@ Add a **Debug.Log** to printout the payload to the terminal:
 UnityEngine.Debug.Log("got ergData " + ergDataEvent.ergData);
 ```
 
-We will rename the **Start** function from Unity to **Awake**. Awake is called before Start, if you are interested in learning more, visit [awake and start](https://learn.unity.com/tutorial/awake-and-start#) tutorial from Unity.
+We will rename the **Start** function from Unity to **Awake**. Awake is called before Start; if you are interested in learning more, visit [awake and start](https://learn.unity.com/tutorial/awake-and-start#) tutorial from Unity.
 
 Inside the Awake function, we will add our **Tutorial1EventListener** to the **Intero Event Manager** event queue with following line:
 
