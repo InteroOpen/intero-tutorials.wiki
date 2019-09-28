@@ -159,5 +159,5 @@ The output of this code is:
 By default, the **pace** variable is zero, so this generates an error in the calculation of the distance. This can be fixed by setting the **pace** variable to any value; for example, if we want a **pace** of 2:00/500m, we should set the **pace** to be 120. We do this directly from the unity editor, by selecting **Tutorial1GenerateEvents** on the hierarchy tree. Then under inspector, we set the **pace** parameter from the **Tutorial1GenerateEvents** script to 120
 ![5SetPace](https://user-images.githubusercontent.com/288289/65623390-4d31c180-df8d-11e9-9c5a-7ea9900795f4.png)
 
-Congratulations! You've now completed the 3rd part of the tutorial.
+**Congratulations! You've now completed Part 3!**
 
