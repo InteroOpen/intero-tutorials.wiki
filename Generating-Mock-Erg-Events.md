@@ -31,7 +31,7 @@ public class Tutorial1EventGenerator : MonoBehaviour
     }
 }
 ```
-We go back to unity editor and hit the run button.
+We go back to the unity editor and hit the run button.
 We will see that we now get many event calls from our event listener, displaying:
 > got ergData [pace: 0,t: 0,d: 0,spm: 0, avgPower: 0, i: 0]
 
