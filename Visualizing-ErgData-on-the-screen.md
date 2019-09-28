@@ -1,25 +1,25 @@
-We will now visualize the data received by the *ErgData event*. We will create a 2d canvas, and display the variables inside the ergData object and then show them on the text UI element. Furthermore, we will set the screen size to be the one of an iPhone SE.
+We will now visualize the data received by the *ErgData event*. We will create a 2d canvas, display the variables inside the ergData object, and then show them on text UI elements. Furthermore, we will set the screen size to be the size of an iPhone SE.
 
-This tutorial starts off from [Generating Mock Erg Events](Generating-Mock-Erg-Events) tutorial, you can also download the starting project file from [here](mock_events).
+This tutorial starts off from [Generating Mock Erg Events](Generating-Mock-Erg-Events) tutorial. You can also download the starting project file from [here](mock_events).
 
 ## 2D Canvas
 
-We start by creating a 2d canvas and text UI. We do this by right clicking on the hierarchy tree from the Unity editor window, and selecting UI and Text.
+We start by creating a 2d canvas and text UI. We do this by right-clicking on the hierarchy tree from the Unity editor window and selecting UI and Text.
 
 ![1 CreateText](https://user-images.githubusercontent.com/288289/65821547-a6535c80-e1fc-11e9-9942-3aae181f6514.png)
 
-We select the text and in the inspector window, we set the name to TimeStatic.
+We select the text, and in the inspector window, we set the name to TimeStatic.
 Then we select Game on the top bar (next to Scene), and add another aspect ratio for an iPhone Screen. We do this by clicking the dropdown menu with the label "free aspect" and then clicking the plus sign. In the popup window, set:
-* label: iPhoneSEPortrait 
-* type: Fixed resolution
+* Label: iPhoneSEPortrait 
+* Type: Fixed resolution
 * Width: 640 
 * Height: 1136  
 
 ![2 AspectRatio](https://user-images.githubusercontent.com/288289/65821548-ab181080-e1fc-11e9-8341-3dd2337872e0.png)
 
-This will make the app screen the size of the iPhone SE in portrait mode, this will help us position the labels and text for our UI that displays the erg events. 
+This will make the app screen the size of the iPhone SE in portrait mode, which will help us position the labels and text for our UI that displays the erg events. 
 
-We now go back to the hierarchy tree and select the text we added before.
+We will now go back to the hierarchy tree and select the text we added before.
 In the inspector window.
 Under **Rect Transform** we set:
 * Pos X: -80
@@ -46,19 +46,19 @@ Under **Text (Script)** we set:
 * Font Size: _40_
 
 Now we will add a white panel as a background for our text to make it easier to read.
-We right click Canvas under the hierarchy tree, then select UI, and Panel.
-In the hierarchy tree we drag the Panel so its above TimeStatic and TimeText, but still nested bellow the Canvas:
+We right-click on Canvas under the hierarchy tree, then select UI, and Panel.
+In the hierarchy tree, we drag the Panel so that it is above TimeStatic and TimeText, but still nested bellow the Canvas:
 
 ![4 Panel ](https://user-images.githubusercontent.com/288289/65821550-abb0a700-e1fc-11e9-9552-566b34107ef3.png)
 
-We will now copy and paste TimeStatic and TimeText, and rename the new components as DistanceStatic and DistanceText. Select both components, and under inspector set the **Pos Y** to 250.
+We will now copy and paste TimeStatic and TimeText and rename the new components as DistanceStatic and DistanceText. Select both components, and under inspector set the **Pos Y** to 250.
 
 Select DistanceStatic, and under inspector **Text (Script)**, and **Text** set it to: _distance:_
 Select DistanceText, and under inspector **Text (Script)**, and **Text** set it to: _300 m_
  
 ![5 Distance](https://user-images.githubusercontent.com/288289/65821551-abb0a700-e1fc-11e9-8366-c87b77f7d8ae.png)
 
-Now repeate the same steps for Pace, Power, SPM, and Calories, so your hierarchy tree looks like:
+Now repeat the same steps for Pace, Power, SPM, and Calories, so your hierarchy tree looks like:
 
 ![6 all componnets](https://user-images.githubusercontent.com/288289/65821552-abb0a700-e1fc-11e9-9bb2-239c96e936b8.png)
 
@@ -66,7 +66,7 @@ Now repeate the same steps for Pace, Power, SPM, and Calories, so your hierarchy
 
 We will now create a canvas controller script that listens to the erg events. 
 Select Canvas from the **Hierarchy tree**, then click on **Add Component** on the inspector window. Type **ErgCanvasController**, Click on **New Script**, and **Create and Add**.
-Open the script by double clicking on the added **ErgCanvasController** script.
+Open the script by double-clicking on the added **ErgCanvasController** script.
 
 Now we will do something similar to what we did on the [Listening to Events](Playing-With-Events#listening-to-events) tutorial.
 
@@ -97,7 +97,7 @@ public Text PowerText;
 public Text SPMText;
 public Text CaloriesText;
 ```
-Now we will set all the components text to zero, as soon as the app starts, we do this by adding inside the **Start** function:
+Now we will set all of the component's text to zero, as soon as the app starts. We do this by adding inside the **Start** function:
 
 ```c#
 TimeText.text = "0 s";
@@ -146,29 +146,29 @@ public class ErgCanvasController : MonoBehaviour
 ```
 ### Connecting Text components to ErgCanvasController Script.
 
-Head back to the Unity Editor window, and select Canvas, in the inspector window, rename the component to **ErgCanvas**, scroll down to the **ErgCanvasController (Script)**, and drag **TextTime** from the hierarchy tree to the **TimeText** slot under the **ErgCanvasController (Script)**. 
-Should look like this:
+Head back to the Unity Editor window, and select Canvas. In the inspector window, rename the component to **ErgCanvas**, scroll down to the **ErgCanvasController (Script)**, and drag **TextTime** from the hierarchy tree to the **TimeText** slot under the **ErgCanvasController (Script)**. 
+It should look like this:
 ![7 canvas](https://user-images.githubusercontent.com/288289/65821553-abb0a700-e1fc-11e9-9752-7ad0bfc17d7f.png)
 
-Do the same thing for all other text components, resulting in:
+Do the same thing for all of other text components, resulting in:
 
 ![Image8](https://user-images.githubusercontent.com/288289/65821554-abb0a700-e1fc-11e9-99c6-12af45bc5243.png)
 
-Now click run, to start the app should result in:
+Now click run to start the app. This should result in:
 
 ![Image9](https://user-images.githubusercontent.com/288289/65821555-ac493d80-e1fc-11e9-84db-168e845b10ff.png)
 
 
 *** Updating UI with ErgData events
 
-Now we will update our UI with the ergData events
+We will update our UI with the ergData events
 
 Now implement the [IListenerErg](IListenerErg) interface, by adding:
 ```c#
 public class ErgCanvasController : MonoBehaviour, IListenerErg
 ```
 
-left-click on IListenerErg and selecting Quick Fix from the menu.
+Left-click on IListenerErg and select Quick Fix from the menu.
 Then select Implement interface explicitly.
 This will add two new methods, **IListenerErg.OnErgDataEvent** and **IListenerErg.OnStrokeDataEvent**
 
@@ -248,7 +248,9 @@ public class ErgCanvasController : MonoBehaviour, IListenerErg
     }
 }
 ```
-And when starting the app, the output should update the UI with the ergData events, and displayed on the consoled:
+When starting the app, the output should update the UI with the ergData events, and display on the console:
 
 ![image10](https://user-images.githubusercontent.com/288289/65821556-ac493d80-e1fc-11e9-963a-a3fe0a66ebf7.png)
+
+Congratulations! You have now completed Part 4!
 
