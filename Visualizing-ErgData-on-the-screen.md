@@ -6,7 +6,7 @@ This tutorial starts off from [Generating Erg Mock Events](Generating-Erg-Mock-E
 
 We start by creating a 2d canvas and text UI. We do this by right clicking on the hierarchy tree from the Unity editor window, and selecting UI and Text.
 
-Image 1 create text
+![1 CreateText](https://user-images.githubusercontent.com/288289/65821547-a6535c80-e1fc-11e9-9942-3aae181f6514.png)
 
 We select the text and in the inspector window, we set the name to TimeStatic.
 Then we select Game on the top bar (next to Scene), and add another aspect ratio for an iPhone Screen. We do this by clicking the dropdown menu with the label "free aspect" and then clicking the plus sign. In the popup window, set:
@@ -15,7 +15,7 @@ Then we select Game on the top bar (next to Scene), and add another aspect ratio
 * Width: 640 
 * Height: 1136  
 
-Image 2 Add aspect ratio iphone
+![2 AspectRatio](https://user-images.githubusercontent.com/288289/65821548-ab181080-e1fc-11e9-8341-3dd2337872e0.png)
 
 This will make the app screen the size of the iPhone SE in portrait mode, this will help us position the labels and text for our UI that displays the erg events. 
 
@@ -32,7 +32,7 @@ Under **Text (Script)** we set:
 * Font Size: 40
 
 Resulting in:
-Image 3 TextStatic inspector
+![3 TextStatic](https://user-images.githubusercontent.com/288289/65821549-ab181080-e1fc-11e9-8b61-7ba5cc57ec6d.png)
 
 We copy and paste TimeStatic from the hierarchy tree. We rename the new UI Element TimeText, and set in the inspector window: 
 Under **Rect Transform** we set:
@@ -49,18 +49,18 @@ Now we will add a white panel as a background for our text to make it easier to 
 We right click Canvas under the hierarchy tree, then select UI, and Panel.
 In the hierarchy tree we drag the Panel so its above TimeStatic and TimeText, but still nested bellow the Canvas:
 
-Image 4 Panel with Text
+![4 Panel ](https://user-images.githubusercontent.com/288289/65821550-abb0a700-e1fc-11e9-9552-566b34107ef3.png)
 
 We will now copy and paste TimeStatic and TimeText, and rename the new components as DistanceStatic and DistanceText. Select both components, and under inspector set the **Pos Y** to 250.
 
 Select DistanceStatic, and under inspector **Text (Script)**, and **Text** set it to: _distance:_
 Select DistanceText, and under inspector **Text (Script)**, and **Text** set it to: _300 m_
  
-Image 5 Disntace component
+![5 Distance](https://user-images.githubusercontent.com/288289/65821551-abb0a700-e1fc-11e9-8366-c87b77f7d8ae.png)
 
 Now repeate the same steps for Pace, Power, SPM, and Calories, so your hierarchy tree looks like:
 
-Image 6 all componnets
+![6 all componnets](https://user-images.githubusercontent.com/288289/65821552-abb0a700-e1fc-11e9-9bb2-239c96e936b8.png)
 
 ## Canvas Controller script
 
@@ -148,15 +148,15 @@ public class ErgCanvasController : MonoBehaviour
 
 Head back to the Unity Editor window, and select Canvas, in the inspector window, rename the component to **ErgCanvas**, scroll down to the **ErgCanvasController (Script)**, and drag **TextTime** from the hierarchy tree to the **TimeText** slot under the **ErgCanvasController (Script)**. 
 Should look like this:
-Image7 drag to script time text
+![7 canvas](https://user-images.githubusercontent.com/288289/65821553-abb0a700-e1fc-11e9-9752-7ad0bfc17d7f.png)
 
 Do the same thing for all other text components, resulting in:
 
-Image8 all connected
+![Image8](https://user-images.githubusercontent.com/288289/65821554-abb0a700-e1fc-11e9-99c6-12af45bc5243.png)
 
 Now click run, to start the app should result in:
 
-Image9 run
+![Image9](https://user-images.githubusercontent.com/288289/65821555-ac493d80-e1fc-11e9-84db-168e845b10ff.png)
 
 
 *** Updating UI with ErgData events
@@ -250,4 +250,5 @@ public class ErgCanvasController : MonoBehaviour, IListenerErg
 ```
 And when starting the app, the output should update the UI with the ergData events, and displayed on the consoled:
 
-Image 10: 
+![image10](https://user-images.githubusercontent.com/288289/65821556-ac493d80-e1fc-11e9-963a-a3fe0a66ebf7.png)
+
