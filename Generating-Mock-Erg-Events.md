@@ -1,6 +1,4 @@
-We will now generate mock erg events every second, which will help us test our app without having to connect to a real erg.
-
-This tutorial starts off from [Playing with events](https://github.com/savashito/intero-tutorials/wiki/Playing-With-Events).
+We will now generate mock erg events every second, which will help us test our app without having to connect to a real erg. This tutorial starts off from [Playing with events](https://github.com/savashito/intero-tutorials/wiki/Playing-With-Events).
 
 ## Updating Tutorial1EventGenerator
 
