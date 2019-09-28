@@ -49,7 +49,7 @@ This generates the following output:
 Every time the **Update** function is called, we increase the distance by one, and the time by 1/60. The reason we increase the time by 1/60 is because the default configuration of Unity is that the **Update** function is called 60 times per second: [Unity Update Documentation](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Update.html). The behavior of the function being called 60 times per second is not guaranteed and can result in poor mock data behavior. Furthermore, this default configuration generates too many events, which is unrealistic and could lead to poor performance in an app.
 
 ## Improving Erg Mock Events
-We will start by limiting the number of events generated every second. This can be achieved by adding a variable to track how many times the **Update** function has been called. We now add a field variable beneath the ```public class Tutorial1EventGenerator : MonoBehaviour```:
+We will start by limiting the number of events generated every second. This can be achieved by adding a variable to track how many times the **Update** function has been called. We will now add the following field variable beneath the ```public class Tutorial1EventGenerator : MonoBehaviour```:
 ```c#
 int updateCount = 0;
 ```
