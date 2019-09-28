@@ -106,12 +106,14 @@ void Update()
     }
 }
 ```
-Now we will work to produce more realistic data. **UnityEngine** provides a useful function:
+Now we will work to produce more realistic data. **UnityEngine** provides a useful variable:
+```c#
+Time.timeSinceLevelLoad;
+```
+This variable holds the time progressed since the scene was loaded. We will use this variable in the **Update** function, and declare the following variable:
 ```c#
 float time = Time.timeSinceLevelLoad;
 ```
-This function holds the time progressed since the scene was loaded. 
-
 Additionally, we calculate distance from the **pace** variable, rather than just adding a fixed distance every frame. **pace** is a variable that indicates the time it takes in seconds to travel 500m. This metric is used by Concept2 machines to indicate how fast you are going. For a machine such as the bikeerg, it’s 1,000m as opposed to 500m. We're going to make the **pace** variable available to be modified from the Unity editor. We do this by added a public field variable called **pace** just below the public class Tutorial1EventGenerator : MonoBehaviour
 ```c#
 public float pace;
