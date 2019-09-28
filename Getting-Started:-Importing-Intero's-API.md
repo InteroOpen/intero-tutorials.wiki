@@ -25,4 +25,4 @@ After everything is imported, you should have a new folder next to Scenes, calle
 
 ![API imported](https://user-images.githubusercontent.com/288289/65477155-0936a380-de4b-11e9-99ac-abcd1f88d200.png)
 
-**Congratulations! You have now imported Intero's API Unity package!**. Now go to [Playing with events](https://github.com/savashito/intero-tutorials/wiki/Playing-With-Events) to have some more fun!
+**Congratulations! You have now imported Intero's API Unity package and finished Part 1!**. Now go to [Playing with events](https://github.com/savashito/intero-tutorials/wiki/Playing-With-Events) to have some more fun!
