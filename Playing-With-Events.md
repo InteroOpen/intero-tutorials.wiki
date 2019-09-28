@@ -202,4 +202,4 @@ The following message should be outputted:
 > got ergData [pace: 0,t: 0,d: 0,spm: 0, avgPower: 0, i: 0]
 
 ![5 Final run](https://user-images.githubusercontent.com/288289/65605206-5495a280-df6e-11e9-93d9-315645198112.png)
-**Congratulations! You have completed your first tutorial!**
+**Great job! You have completed Part 2!**
