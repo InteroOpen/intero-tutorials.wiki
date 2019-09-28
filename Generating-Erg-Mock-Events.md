@@ -87,7 +87,14 @@ void Update()
 }
 ```
 
-Additionally, we can save some more processing resources by only updating the calculation of distance, speed, and the creation of the ErgDataEvent object when 10 **Update**'s happen:
+Additionally, we can save some more processing resources by only updating the calculation of distance, speed, and the creation of the ErgDataEvent object when 10 **Update**'s happen. This can be done by moving 
+```c# 
+ergData.distance = 1 + ergData.distance;
+ergData.time = 1.0f/60.0f + ergData.time;
+ErgDataEvent e = new ErgDataEvent(erg);
+```
+into the conditional statement, resulting in:
+
 ```c#
 void Update()
 {
