@@ -1,6 +1,6 @@
 We will now visualize the data received by the *ErgData event*. We will create a 2d canvas, and display the variables inside the ergData object and then show them on the text UI element. Furthermore, we will set the screen size to be the one of an iPhone SE.
 
-This tutorial starts off from [Generating Erg Mock Events](Generating-Erg-Mock-Events) tutorial, you can also download the starting project file from [here](mock_events).
+This tutorial starts off from [Generating Mock Erg Events](Generating-Mock-Erg-Events) tutorial, you can also download the starting project file from [here](mock_events).
 
 ## 2D Canvas
 
