@@ -2,7 +2,7 @@ We will now generate mock erg events every second, which will help us test our a
 
 ## Updating Tutorial1EventGenerator
 
-We start by opening **Tutorial1EventGenerator.cs**. Then from the Start function, we move
+We will start by opening **Tutorial1EventGenerator.cs**. Then, from the Start function, we move
 ```c#
 ErgDataEvent e = new ErgDataEvent(ergData);
 InteroEventManager.GetEventManager().SendEvent(e);
