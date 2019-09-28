@@ -57,7 +57,7 @@ Every time the **Update** function is called, we want to add one value to the co
 ```c#
 updateCount++;
 ```
-Only when the counter exceeds a value, 10 for example, we want to generate a new erg event.
+Only when the counter exceeds a value, such as 10 for example, we want to generate a new erg event.
 We do this by wrapping the call that generates the event (``` InteroEventManager.GetEventManager().SendEvent(e); ```) with a conditional that checks if the **Update** function has been called 10 times since the last call:
 
 ```c#
