@@ -1,5 +1,5 @@
 ## Install Unity
-This tutorial assumes you have some experience with Unity or Game development. If that's not the case, please download Unity, and read more at:
+This tutorial assumes that you have some experience with Unity or Game development. If that's not the case, please download Unity, and read more at:
 [Unity Official Website](https://unity.com/)
 
 After having installed Unity,
