@@ -113,12 +113,15 @@ Now we will work to produce more realistic data, UnityEngine provides a function
 ```c#
 float time = Time.timeSinceLevelLoad;
 ```
-This function holds the time progressed since the scene was loaded. Additionally we calculate the distance from the pace variable, rather than just adding something every frame.
+This function holds the time progressed since the scene was loaded. 
+
+Additionally, we calculate distance from the **pace** variable, rather than just adding a fixed distance every frame. Pace is a variable that indicates the time it takes in seconds to travel 500m. This metric is used by Concept2 machines to indicate how fast you are going. For a machine such as the bikeerg, it’s 1,000m as opposed to 500m. We're going to make the pace variable available to be modified from the Unity editor. We do this by added a public field variable called pace just below the public class Tutorial1EventGenerator : MonoBehaviour
+```c#
+public float pace;
+```
 ```c#
 float distance = 500 * (time / pace); // Distance in meters
 ```
-Pace is a variable that indicates the time it takes in seconds to travel 500 m. Usually this type of metric is used by Concept2 PM5 Rowing Machines. For example, if someone is rowing at a pace of 2:00 per 500m, pace would be 120s (60s + 60s = 2 min).
-
 The resulting code is:
 ```c#
 using UnityEngine;
@@ -152,10 +155,9 @@ namespace Intero.BLE
     }
 }
 ```
-The output of this code 
+The output of this code is:
 ![4ZeroPace](https://user-images.githubusercontent.com/288289/65623388-4c992b00-df8d-11e9-98ba-0ddb40664a25.png)
-By default the pace is zero, so this generates an error in the calculation of the distance. This can be fixed by setting the pace variable to any value, for example if we want a pace of 2:00/500m we should set pace to be 120.
-We do this directly from the unity editor, by selecting **Tutorial1GenerateEvents** on the hierarchy tree. Then under inspector, we set the pace parameter from the **Tutorial1GenerateEvents** script to 120
+By default, the pace is zero, so this generates an error in the calculation of the distance. This can be fixed by setting the pace variable to any value; for example, if we want a pace of 2:00/500m, we should set the pace to be 120. We do this directly from the unity editor, by selecting **Tutorial1GenerateEvents** on the hierarchy tree. Then under inspector, we set the pace parameter from the **Tutorial1GenerateEvents** script to 120
 ![5SetPace](https://user-images.githubusercontent.com/288289/65623390-4d31c180-df8d-11e9-9c5a-7ea9900795f4.png)
 
 
