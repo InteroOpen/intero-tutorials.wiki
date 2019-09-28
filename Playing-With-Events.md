@@ -10,7 +10,7 @@ To understand how events work, we will now create two new scripts: one that gene
 We do this by right-clicking on the project window and selecting Create, Folder.  
 Name the folder **Scripts**.
 
-If you have trouble finding the project windows, I suggest going to the [Unity Documentation](https://docs.unity3d.com/Manual/LearningtheInterface.html) for a good understanding about the unity editor UI layout.
+If you have trouble finding the project windows, I suggest going to the [Unity Documentation](https://docs.unity3d.com/Manual/LearningtheInterface.html) for an explanation of the unity editor UI layout.
 
 ![new_folder](https://user-images.githubusercontent.com/288289/65549787-d5f42300-dee3-11e9-85a0-4b4b3a70f79b.png)
 
