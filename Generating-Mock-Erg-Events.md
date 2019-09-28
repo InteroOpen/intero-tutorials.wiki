@@ -46,7 +46,7 @@ ergData.time = 1.0f/60.0f + ergData.time;
 
 This generates the following output:
 ![3UpdtatingTimeDistance](https://user-images.githubusercontent.com/288289/65623387-4c992b00-df8d-11e9-82bd-eb51ec24aab8.png)
-Every time **Update** is called, we increase the distance by one, and the time by 1/60. The reason we increase the time by 1/60 is because the default configuration of Unity is that **Update** is called 60 times per second: [Unity Update Documentation](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Update.html). The behavior of the function being called 60 times per second is not guaranteed and can result in poor mock data behavior. Furthermore, this default configuration generates too many events, which is unrealistic and could lead to poor performance in an app.
+Every time the **Update** function is called, we increase the distance by one, and the time by 1/60. The reason we increase the time by 1/60 is because the default configuration of Unity is that the **Update** function is called 60 times per second: [Unity Update Documentation](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Update.html). The behavior of the function being called 60 times per second is not guaranteed and can result in poor mock data behavior. Furthermore, this default configuration generates too many events, which is unrealistic and could lead to poor performance in an app.
 
 ## Improving Erg Mock Events
 We will start by limiting the number of events generated every second. This can be achieved by adding a variable to track how many times the **Update** function has been called. We now add a field variable beneath the ```public class Tutorial1EventGenerator : MonoBehaviour```:
