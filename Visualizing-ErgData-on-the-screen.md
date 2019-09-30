@@ -26,6 +26,7 @@ Under **Rect Transform** we set:
 * Pos Y: 300
 * Pos Width: 360
 * Pos Height: 800
+
 Under **Text (Script)** we set:
 * Text: time:
 * Font: Arial
@@ -39,7 +40,8 @@ Under **Rect Transform** we set:
 * Pos X: 50
 * Pos Y: 300
 * Pos Width: 360
-* Pos Height: 800
+* Pos Height: 80
+
 Under **Text (Script)** we set:
 * Text: _120_
 * Font: _Arial_
