@@ -75,7 +75,7 @@ void Update()
     updateCount++;
     ergData.distance = 1 + ergData.distance;
     ergData.time = 1.0f/60.0f + ergData.time;
-    ErgDataEvent e = new ErgDataEvent(erg);
+    ErgDataEvent e = new ErgDataEvent(ergData);
     if (updateCount > 10)
     {
         updateCount = 0;
@@ -88,7 +88,7 @@ Additionally, we can save some more processing resources by only updating the ca
 ```c# 
 ergData.distance = 1 + ergData.distance;
 ergData.time = 1.0f/60.0f + ergData.time;
-ErgDataEvent e = new ErgDataEvent(erg);
+ErgDataEvent e = new ErgDataEvent(ergData);
 ```
 into the conditional statement, resulting in:
 
@@ -100,7 +100,7 @@ void Update()
     {
         ergData.distance = 1 + ergData.distance;
         ergData.time = 1.0f/60.0f + ergData.time;
-        ErgDataEvent e = new ErgDataEvent(erg);
+        ErgDataEvent e = new ErgDataEvent(ergData);
         updateCount = 0;
         InteroEventManager.GetEventManager().SendEvent(e);
     }
@@ -147,7 +147,7 @@ namespace Intero.BLE
                 erg.time = time;
                 erg.pace = pace;
                 erg.distance = distance;
-                ErgDataEvent e = new ErgDataEvent(erg);
+                ErgDataEvent e = new ErgDataEvent(ergData);
                 InteroEventManager.GetEventManager().SendEvent(e);
             }
         }
