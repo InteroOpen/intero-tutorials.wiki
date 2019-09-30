@@ -123,33 +123,36 @@ float distance = 500 * (time / pace); // Distance in meters
 ```
 The resulting code is:
 ```c#
-using UnityEngine;
 using Intero.Common;
 using Intero.Events;
-using System.Collections;
+using UnityEngine;
 
-namespace Intero.BLE
+public class Tutorial1EventGenerator : MonoBehaviour
 {
-    public class Tutorial1EventGenerator : MonoBehaviour
-    {
-        ErgData erg = new ErgData();
-        public float pace;
-        int updateCount = 0;
+    int updateCount = 0;
+    public float pace;
 
-        void Update()
+    // Start is called before the first frame update
+    ErgData ergData;
+    void Start()
+    {
+        ergData = new ErgData();
+
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        float time = Time.timeSinceLevelLoad;
+        float distance = 500 * (time / pace); // Distance in meters
+        updateCount++;
+        ergData.distance = 1 + ergData.distance;
+        ergData.time = 1.0f / 60.0f + ergData.time;
+        ErgDataEvent e = new ErgDataEvent(ergData);
+        if (updateCount > 10)
         {
-            float time = Time.timeSinceLevelLoad;
-            float distance = 500 * (time / pace); // Distance in meters
-            updateCount++;
-            if (updateCount > 10)
-            {
-                updateCount = 0;
-                erg.time = time;
-                erg.pace = pace;
-                erg.distance = distance;
-                ErgDataEvent e = new ErgDataEvent(ergData);
-                InteroEventManager.GetEventManager().SendEvent(e);
-            }
+            updateCount = 0;
+            InteroEventManager.GetEventManager().SendEvent(e);
         }
     }
 }
