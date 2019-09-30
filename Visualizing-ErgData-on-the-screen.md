@@ -73,7 +73,7 @@ We will now create a canvas controller script that listens to the erg events.
 Select Canvas from the **Hierarchy tree**, then click on **Add Component** on the inspector window. Type **ErgCanvasController**, Click on **New Script**, and **Create and Add**.
 Open the script by double-clicking on the added **ErgCanvasController** script.
 
-Now we will do something similar to what we did on the [Listening to Events](Playing-With-Events#listening-to-events) tutorial.
+Now we will do something similar to what we did in the [Listening to Events](Playing-With-Events#listening-to-events) tutorial.
 
 We will add the:
 * Intero.Event library, to listen to erg events.
@@ -102,7 +102,7 @@ public Text PowerText;
 public Text SPMText;
 public Text CaloriesText;
 ```
-Now we will set all of the component's text to zero, as soon as the app starts. We do this by adding inside the **Start** function:
+Now we will set all of the component's text to zero, as soon as the app starts. We do this by adding the following inside of the **Start** function:
 
 ```c#
 TimeText.text = "0 s";
@@ -155,7 +155,7 @@ Head back to the Unity Editor window, and select Canvas. In the inspector window
 It should look like this:
 ![7 canvas](https://user-images.githubusercontent.com/288289/65821553-abb0a700-e1fc-11e9-9752-7ad0bfc17d7f.png)
 
-Do the same thing for all of other text components, resulting in:
+Do the same thing for all of the other text components, resulting in:
 
 ![Image8](https://user-images.githubusercontent.com/288289/65821554-abb0a700-e1fc-11e9-99c6-12af45bc5243.png)
 
@@ -253,7 +253,7 @@ public class ErgCanvasController : MonoBehaviour, IListenerErg
     }
 }
 ```
-When starting the app, the output should update the UI with the ergData events, and display on the console. If the distance reads as "infinity," go to the InteroEventGenerator inspector window and set the pace to 120 or whatever pace you wish.
+When starting the app, the output should update the UI with the ergData events and display on the console. If the distance reads as "infinity," go to the InteroEventGenerator inspector window and set the pace to 120 or whatever pace you wish.
 
 ![image10](https://user-images.githubusercontent.com/288289/65821556-ac493d80-e1fc-11e9-963a-a3fe0a66ebf7.png)
 
