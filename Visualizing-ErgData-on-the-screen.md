@@ -164,7 +164,7 @@ Now click run to start the app. This should result in:
 ![Image9](https://user-images.githubusercontent.com/288289/65821555-ac493d80-e1fc-11e9-84db-168e845b10ff.png)
 
 
-*** Updating UI with ErgData events
+*** Updating UI with ErgData events *** 
 
 We will update our UI with the ergData events
 
