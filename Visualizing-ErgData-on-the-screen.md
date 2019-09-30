@@ -250,7 +250,7 @@ public class ErgCanvasController : MonoBehaviour, IListenerErg
     }
 }
 ```
-When starting the app, the output should update the UI with the ergData events, and display on the console:
+When starting the app, the output should update the UI with the ergData events, and display on the console. If the distance reads as "infinity," go to the InteroEventGenerator inspector window and set the pace to 120 or whatever pace you wish.
 
 ![image10](https://user-images.githubusercontent.com/288289/65821556-ac493d80-e1fc-11e9-963a-a3fe0a66ebf7.png)
 
