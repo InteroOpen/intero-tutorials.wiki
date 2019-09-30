@@ -59,7 +59,7 @@ We will now copy and paste TimeStatic and TimeText and rename the new components
 
 Select DistanceStatic, and under the inspector **Text (Script)**, and **Text**, set it to: _distance_
 
-Select DistanceText, and under the inspector **Text (Script)**, and **Text** set it to: _300 m_
+Select DistanceText, and under the inspector **Text (Script)**, and **Text**, set it to: _300 m_
  
 ![5 Distance](https://user-images.githubusercontent.com/288289/65821551-abb0a700-e1fc-11e9-8366-c87b77f7d8ae.png)
 
