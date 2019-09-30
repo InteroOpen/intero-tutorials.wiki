@@ -1,4 +1,4 @@
-We will now visualize the data received by the *ErgData event*. We will create a 2d canvas, display the variables inside the ergData object, and then show them on text UI elements. Furthermore, we will set the screen size to be the size of an iPhone SE.
+We will now visualize the data received by the *ErgData event*. We will create a 2d canvas, display the variables inside the ergData object, and show them on text UI elements. Furthermore, we will set the screen size to be the size of an iPhone SE.
 
 This tutorial starts off from [Generating Mock Erg Events](Generating-Mock-Erg-Events) tutorial. You can also download the starting project file from [here](mock_events).
 
@@ -19,8 +19,8 @@ Then we select Game on the top bar (next to Scene), and add another aspect ratio
 
 This will make the app screen the size of the iPhone SE in portrait mode, which will help us position the labels and text for our UI that displays the erg events. 
 
-We will now go back to the hierarchy tree and select the text we added before.
-In the inspector window.
+We will now go back to the hierarchy tree and select the text we added before. Head to the inspector window.
+
 Under **Rect Transform** we set:
 * Pos X: -80
 * Pos Y: 300
@@ -35,7 +35,8 @@ Under **Text (Script)** we set:
 Resulting in:
 ![3 TextStatic](https://user-images.githubusercontent.com/288289/65821549-ab181080-e1fc-11e9-8b61-7ba5cc57ec6d.png)
 
-We copy and paste TimeStatic from the hierarchy tree. We rename the new UI Element TimeText, and set in the inspector window: 
+We copy and paste TimeStatic from the hierarchy tree. We rename the new UI Element TimeText, and head back to the inspector window: 
+
 Under **Rect Transform** we set:
 * Pos X: 50
 * Pos Y: 300
