@@ -33,6 +33,7 @@ Under **Text (Script)** we set:
 * Font Size: 40
 
 Resulting in:
+
 ![3 TextStatic](https://user-images.githubusercontent.com/288289/65821549-ab181080-e1fc-11e9-8b61-7ba5cc57ec6d.png)
 
 We copy and paste TimeStatic from the hierarchy tree. We rename the new UI Element TimeText, and head back to the inspector window: 
