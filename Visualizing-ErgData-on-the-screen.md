@@ -25,7 +25,7 @@ Under **Rect Transform** we set:
 * Pos X: -80
 * Pos Y: 300
 * Pos Width: 360
-* Pos Height: 800
+* Pos Height: 80
 
 Under **Text (Script)** we set:
 * Text: time:
