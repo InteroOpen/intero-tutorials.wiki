@@ -60,8 +60,10 @@ Image 12 select iphone,
 
 Click on the play button, and it should compile and run on the phone:
 
-Image 13
+Image 13 play button
 
 On the phone it should show the UI 
 
 ## Connecting to PM5
+
+Now we will do something more fun, which is to connect via Bluetooth Low Energy to the PM5 to extract the real telemetry data information.
