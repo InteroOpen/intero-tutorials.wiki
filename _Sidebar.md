@@ -3,7 +3,7 @@
 1. [Playing with Events](https://github.com/savashito/intero-tutorials/wiki/Playing-With-Events)
 1. [Mocking Events](https://github.com/savashito/intero-tutorials/wiki/Generating-Mock-Erg-Events)
 1. [Visualizing ErgData](https://github.com/savashito/intero-tutorials/wiki/Visualizing-ErgData-on-the-screen)
-
+1. [Running on iPhone](Running-the-code-on-the-iPhone)
 ## Tutorials
 * Notification system
 * Bluetooth low energy
