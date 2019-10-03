@@ -56,7 +56,7 @@ image 11 BLE
 Now it's time to compile and run it on your iPhone, connect your iPhone via bluetooth to the computer.
 Click on **Generic iOS Device**, and select the name of your the iPhone:
 
-Image 12 select iphone,
+Image 12 select iPhone,
 
 Click on the play button, and it should compile and run on the phone:
 
@@ -67,3 +67,7 @@ On the phone it should show the UI
 ## Connecting to PM5
 
 Now we will do something more fun, which is to connect via Bluetooth Low Energy to the PM5 to extract the real telemetry data information.
+
+Go back to Unity, go into the **InteroAPI** folder, then **BLE**, and **Prefab**. Drag **BLEReciever** to the bottom of the **hierarchy tree**. Select **BLEReciever** prefab and set the **Erg Simulator (Script)** to off.
+
+Image 15 drag BLE Receiver 
