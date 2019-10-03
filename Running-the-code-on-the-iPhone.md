@@ -66,8 +66,16 @@ On the phone it should show the UI
 
 ## Connecting to PM5
 
-Now we will do something more fun, which is to connect via Bluetooth Low Energy to the PM5 to extract the real telemetry data information.
+Now we will do something more fun, which is to connect via Bluetooth Low Energy (**BLE**) to the PM5 to extract the real telemetry data information.
+We need to first disable the event generation from our **Tutorial1GenerateEvents**, so it doesn't conflict with the events generated from reading the real **BLE** data from the erg.
+Go back to Unity Editor, and from the **hierarchy tree**, select **Tutorial1GenerateEvents**, from the inspector set it as inactive, by unchecking the box next to the name. 
 
-Go back to Unity, go into the **InteroAPI** folder, then **BLE**, and **Prefab**. Drag **BLEReciever** to the bottom of the **hierarchy tree**. Select **BLEReciever** prefab and set the **Erg Simulator (Script)** to off.
+Image 13.5
 
-Image 15 drag BLE Receiver 
+Now go into the **InteroAPI** folder, then **BLE**, and **Prefab**. Drag **BLEReciever** to the bottom of the **hierarchy tree**. Select **BLEReciever** prefab and set the **Erg Simulator (Script)** to off.
+
+Image 14 drag BLE Receiver 
+
+Now do the same process we did to build on [Compiling project to XCode](#Compiling_project_to_XCode), and you are all set:
+
+Image 15, running on iphone
