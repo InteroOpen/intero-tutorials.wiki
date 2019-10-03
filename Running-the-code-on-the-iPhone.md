@@ -62,7 +62,9 @@ Click on the play button, and it should compile and run on the phone:
 
 ![13 build iPhone Rod](https://user-images.githubusercontent.com/288289/66131071-60a9e180-e5b8-11e9-9ce8-695c38788cad.png)
 
-On the phone it should show the UI 
+On the phone it should show the UI:
+
+Imageb1 Phone UI
 
 ## Connecting to PM5
 
@@ -76,6 +78,24 @@ Now go into the **InteroAPI** folder, then **BLE**, and **Prefab**. Drag **BLERe
 
 ![14 BLEPrefab](https://user-images.githubusercontent.com/288289/66131073-60a9e180-e5b8-11e9-8042-b5dcecceb448.png)
 
-Now do the same process we did to build on [Compiling project to XCode](#Compiling_project_to_XCode), and you are all set:
+Now do the same process we did to build on [Compiling project to XCode](#Compiling_project_to_XCode), and you are all set, when the app starts running, it should display everything in zeros, because its not connected to the PM5:
 
-Image 15, running on iphone
+![15 running iphone](https://user-images.githubusercontent.com/288289/66134901-b2ee0100-e5be-11e9-839f-3d48926f2ec0.JPG)
+
+To connect, make sure your Bluetooth is on:
+
+![15 5 BLE On](https://user-images.githubusercontent.com/288289/66134903-b2ee0100-e5be-11e9-9195-28b56659a077.JPG)
+
+and while the app os running, turn on the PM5 monitor, go to
+
+![16 PM5 on](https://user-images.githubusercontent.com/288289/66134904-b2ee0100-e5be-11e9-9616-805bf9f058f6.JPG)
+
+It should display connection successful
+
+![16 5 PM5 success](https://user-images.githubusercontent.com/288289/66134905-b2ee0100-e5be-11e9-9438-08f53146e9bb.JPG)
+
+And now start rowing to see how the screen gets updated with your progress!
+
+![17 update phone](https://user-images.githubusercontent.com/288289/66134907-b2ee0100-e5be-11e9-9407-1d5a926c14a1.JPG)
+
+Amazing! you are now connected the the PM5, and now you can start doing some fun stuff!!
