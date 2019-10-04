@@ -16,7 +16,7 @@ Now we will run the code on Unity to check that everything is still working. We 
 
 ![3 checking work](https://user-images.githubusercontent.com/288289/66131058-5f78b480-e5b8-11e9-8111-47c4fee4d642.png)
 
-Now reopen the **Build Settings** window again by clicking file on the top menu and selecting **Build Settings**. Click on **Build** and, a window will appear asking where to save the build file. Create a Build folder in the project directory, select it and click ok.
+Now reopen the **Build Settings** window again by clicking file on the top menu and selecting **Build Settings**. Click on **Build**, and a window will appear asking where to save the build file. Create a Build folder in the project directory, select it and click ok.
 A progress bar will show up, and it will take a minute to create the Xcode Project.
 
 ![4 build ios](https://user-images.githubusercontent.com/288289/66131060-5f78b480-e5b8-11e9-9b46-bbf5e9abecef.png)
