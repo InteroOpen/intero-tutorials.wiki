@@ -98,4 +98,4 @@ Now start rowing to see how the screen is updated with your progress!
 
 ![17 update phone](https://user-images.githubusercontent.com/288289/66134907-b2ee0100-e5be-11e9-9407-1d5a926c14a1.JPG)
 
-Congratulations! You are now connected the the PM5!
+Congratulations! You are now connected to the PM5!
