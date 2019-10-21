@@ -3,6 +3,8 @@ Welcome to the intero-tutorials wiki!
 
 The easiest way to get started is to follow the instalation guide
 
+[Importing Intero API to Unity](https://github.com/savashito/intero-tutorials/wiki/Getting-Started:-Importing-Intero's-API)
+
 ## Pre Requisits
 
 * Unity
